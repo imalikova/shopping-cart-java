@@ -1,6 +1,6 @@
 public class Product {
-    private String name;
-    private double priceUsd;
+    private final String name;
+    private final double priceUsd;
 
     public Product(String name, double priceUsd) {
         this.name = name;

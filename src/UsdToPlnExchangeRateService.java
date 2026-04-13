@@ -1,6 +1,6 @@
     public class UsdToPlnExchangeRateService implements ExchangeRateService {
 
-    private double rate;
+    private final double rate;
         public UsdToPlnExchangeRateService(double rate) {
             this.rate = rate;
         }

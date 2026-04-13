@@ -3,10 +3,10 @@ import java.util.List;
 
 public class SimpleShoppingCart implements ShoppingCart {
 
-    private List<CartItem> items = new ArrayList<>();
+    private final List<CartItem> items = new ArrayList<>();
 
     //interface reference
-    private ExchangeRateService exchangeRateService;
+    private final ExchangeRateService exchangeRateService;
 
     // constructor. This runs when object is created.
     public SimpleShoppingCart(ExchangeRateService exchangeRateService) {
